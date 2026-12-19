@@ -5,7 +5,7 @@
   "main": "src/app.js",
   "private": true,
   "scripts": {
-    "dev": "node --watch src/app.js",
+    "dev": "node --watch scripts/dev.js",
     "start": "node src/app.js",
     "db:setup": "node scripts/db-setup.js",
     "test": "node scripts/smoke-test.js"

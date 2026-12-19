@@ -8,7 +8,7 @@ const routes = require('./routes');
 const { logRoute } = require('./logger');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = Number(process.env.PORT || 3000);
 
 // View（画面テンプレート）の設定：views/ フォルダの .ejs ファイルを使う
 app.set('view engine', 'ejs');
@@ -45,6 +45,6 @@ app.use((err, req, res, next) => {
   res.status(500).send('サーバーでエラーが起きました。ターミナルのログを確認してください。');
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`🚀 http://localhost:${PORT} で起動しました（止めるときは Ctrl + C）`);
 });
